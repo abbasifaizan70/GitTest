@@ -9,6 +9,7 @@
 
     /* Bundler mode */
     "moduleResolution": "bundler",
+    "jsxImportSource": "react",
     "allowImportingTsExtensions": true,
     "isolatedModules": true,
     "moduleDetection": "force",
